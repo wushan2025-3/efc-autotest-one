@@ -12,7 +12,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 const asyncHandler = (fn) => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
 
 app.get('/api/health', (req, res) => {
-  res.json({ ok: true, framework: 'express', flavor: 'listen', service: '留言板修改替换文件测试删除代码修改的88888', message: '服务运行中' });
+  res.json({ ok: true, framework: 'express', flavor: 'listen', service: '留言板修改替换文件测试删除代码修改的88888', message: 'github-build-autotest-1796968078' });
 });
 
 app.get('/api/users/:id', asyncHandler(async (req, res) => {
