@@ -1,5 +1,10 @@
 {
   "name": "express",
   "installCommand": "npm ci",
-  "buildCommand": "npm run --if-present build"
+  "buildCommand": "npm run --if-present build",
+  "regionFunction": {
+  "instanceType": "4c8g",
+  "minInstances": 0,
+  "concurrency": 200
+  }
 }
