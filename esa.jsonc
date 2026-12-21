@@ -3,6 +3,7 @@
   "installCommand": "npm ci",
   "buildCommand": "npm run --if-present build",
   "regionFunction": {
+  "region": "cn-beijing"
   "instanceType": "4c8g",
   "minInstances": 0,
   "concurrency": 200
