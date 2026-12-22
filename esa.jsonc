@@ -4,7 +4,7 @@
   "buildCommand": "npm run --if-present build",
   "regionFunction": {
   "instanceType": "1c2g",
-  "minInstances": 100,
+  "minInstances": 0,
   "concurrency": 200
   }
 }
