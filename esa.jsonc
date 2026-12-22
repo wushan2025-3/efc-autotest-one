@@ -8,6 +8,6 @@
     // 用于验证"既不命中静态也不命中云函数"时是回源还是 404（文档待确认项）
     "notFoundStrategy": "singlePageApplication"
   },
-  "edgeFunctionFirst": [],
+  "edgeFunctionFirst": ["/api/*"],
 
 }
