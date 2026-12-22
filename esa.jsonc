@@ -1,5 +1,12 @@
 {
   "name": "express",
   "installCommand": "npm ci",
-  "buildCommand": "npm run --if-present build"
+  "buildCommand": "npm run --if-present build",
+  "assets": {
+    // 本仓库静态资源在 public/（模板示例的 ./dist 是 vite 产物目录，不适用本仓库）
+    "directory": "./public",
+    // 用于验证"既不命中静态也不命中云函数"时是回源还是 404（文档待确认项）
+    "notFoundStrategy": "singlePageApplication"
+  },
+  "edgeFunctionFirst": true,
 }
