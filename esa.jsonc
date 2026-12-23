@@ -5,7 +5,7 @@
   "regionFunction": {
   "region": "cn-beijing",
   "instanceType": "1c2g",
-  "minInstances": 0,
+  "minInstances": 100,
   "concurrency": 200
   }
 }
